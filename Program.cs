@@ -36,7 +36,7 @@ class Program
                 _                      => throw new InvalidOperationException($"Phép toán '{op}' không hợp lệ!")
             };
 
-            return value.ToString("F2", System.Globalization.CultureInfo.InvariantCulture);   // 2 chữ số thập phân, luôn dùng dấu chấm
+            return value.ToString("F2", System.Globalization.CultureInfo.InvariantCulture); 
         }
         catch (DivideByZeroException)
         {
