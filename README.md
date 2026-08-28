@@ -1,4 +1,8 @@
-﻿# Calculator — C# Switch Expression & Pattern Matching
+# Calculator — C# Switch Expression & Pattern Matching
+
+[![GitHub](https://img.shields.io/badge/GitHub-Calculator-blue?logo=github)](https://github.com/phmthnh/Calculator)
+
+🔗 **Repo:** https://github.com/phmthnh/Calculator
 
 Ung dung console C# minh hoa switch expression, pattern matching voi guard clause, va xu ly ngoai le chia cho 0.
 
